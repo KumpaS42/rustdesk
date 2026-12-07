@@ -397,7 +397,7 @@ class _DesktopHomePageState extends State<DesktopHomePage>
         children: [
                         Padding(
                 padding: const EdgeInsets.only(bottom: 12.0),
-                child: Image.asset('assets/gebzenetwork-logo.png', width: 190, fit: BoxFit.contain),
+                child: Image.asset('assets/gebzenetwork-logo.png', width: double.infinity, fit: BoxFit.contain),
               ),
           Column(
             children: [
