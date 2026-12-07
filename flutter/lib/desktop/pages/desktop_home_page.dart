@@ -395,6 +395,10 @@ class _DesktopHomePageState extends State<DesktopHomePage>
         mainAxisAlignment: MainAxisAlignment.start,
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
+                        Padding(
+                padding: const EdgeInsets.only(bottom: 12.0),
+                child: Image.asset('assets/gebzenetwork-logo.png', width: 190, fit: BoxFit.contain),
+              ),
           Column(
             children: [
               if (!isOutgoingOnly)
