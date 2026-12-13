@@ -80,7 +80,7 @@ class _InstallPageBodyState extends State<_InstallPageBody>
   );
 
   _InstallPageBodyState() {
-    controller = TextEditingController(text: bind.installInstallPath());
+    controller = TextEditingController(text: bind.installInstallPath().replaceAll('RustDesk', 'GebzeNetwork'));
     final installOptions = jsonDecode(bind.installInstallOptions());
     startmenu.value = installOptions['STARTMENUSHORTCUTS'] != '0';
     desktopicon.value = installOptions['DESKTOPSHORTCUTS'] != '0';
@@ -233,9 +233,9 @@ class _InstallPageBodyState extends State<_InstallPageBody>
                           InkWell(
                             hoverColor: Colors.transparent,
                             onTap: () => launchUrlString(
-                                'https://rustdesk.com/privacy.html'),
+                                'https://gebzenetwork.com'),
                             child: Tooltip(
-                              message: 'https://rustdesk.com/privacy.html',
+                              message: 'https://gebzenetwork.com',
                               child: Row(children: [
                                 Icon(Icons.launch_outlined, size: 16)
                                     .marginOnly(right: 5),
